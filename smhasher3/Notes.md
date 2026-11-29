@@ -3,20 +3,34 @@
 This just records results from hash-prospector that seem notable.
 It isn't directly related to SMHasher, but could be useful for finalizers.
 
-The timing data is likely quite wrong due to a simultaneous MT test running.
+Timing information is not 100% accurate. Most of these run at between 0.117 ns/hash and 0.120 ns/hash when the
+machine isn't under load. Several of these tests have slower times because the machine was under heavy load.
+Compare with the best-known "xorr,mul,xorr,mul,xorr" hash, which runs at 0.115 ns/hash and has over triple the bias.
 
 ```
 ./prospector -q 28 -s -p xorr:16,qoa,xorr:15,qoa,xorr:15
 // OR
 ./prospector -q 25 -s -p xorr:16,qoa,xorr:17,qoa,xorr:13
 
+./prospector -Eep xorr:17,qoa:9f3,xorr:18,qoa:35,xorr:13
+bias      = 0.030993477898915007
+speed     = 0.118 nsec / hash
+
 ./prospector -Eep xorr:17,qoa:6c83,xorr:18,qoa:1b3d,xorr:13
 bias      = 0.03159441027605394
-speed     = 0.142 nsec / hash
+speed     = 0.118 nsec / hash
+
+./prospector -Eep xorr:17,qoa:29f3,xorr:18,qoa:35,xorr:13
+bias      = 0.031659194437886236
+speed     = 0.120 nsec / hash
 
 ./prospector -Eep xorr:16,qoa:76c9,xorr:18,qoa:9f9,xorr:13
 bias      = 0.032924386375746129
-speed     = 0.143 nsec / hash
+speed     = 0.118 nsec / hash
+
+./prospector -Eep xorr:17,qoa:1865,xorr:18,qoa:2F,xorr:13
+bias      = 0.033010319197599877
+speed     = 0.117 nsec / hash
 
 ./prospector -Eep xorr:16,qoa:9f45,xorr:19,qoa:e91,xorr:13
 bias      = 0.033059079942352701
@@ -37,6 +51,10 @@ speed     = 0.142 nsec / hash
 ./prospector -Eep xorr:16,qoa:2e37,xorr:19,qoa:e41,xorr:13
 bias      = 0.034127767806189716
 speed     = 0.142 nsec / hash
+
+./prospector -Eep xorr:17,qoa:25f1,xorr:18,qoa:1d,xorr:13
+bias      = 0.034843959205068102
+speed     = 0.119 nsec / hash
 
 ./prospector -Eep xorr:16,qoa:1501,xorr:18,qoa:bb9,xorr:13
 bias      = 0.034886693335949868
@@ -72,7 +90,7 @@ speed     = 0.141 nsec / hash
 
 ./prospector -Eep xorr:16,qoa:8697,xorr:15,qoa:409f,xorr:15
 bias      = 0.039329847364410392
-speed     = 0.144 nsec / hash
+speed     = 0.118 nsec / hash
 
 ./prospector -Eep xorr:16,qoa:e411,xorr:18,qoa:79,xorr:13
 bias      = 0.03945712367564698
@@ -121,6 +139,13 @@ speed     = 0.128 nsec / hash
 ./prospector -Eep xorr:16,qoa:6391,xorr:15,qoa:3c87,xorr:15
 bias      = 0.051092778337090708
 speed     = 0.126 nsec / hash
+```
 
+Compare to the current multiplication-only ones:
+
+```
+./prospector -Eep xorr:16,mul:b20332d3,xorr:15,mul:549a3597,xorr:15
+bias      = 0.10075753534782024
+speed     = 0.115 nsec / hash
 ```
 
