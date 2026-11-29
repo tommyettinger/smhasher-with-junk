@@ -12,8 +12,16 @@ Compare with the best-known "xorr,mul,xorr,mul,xorr" hash, which runs at 0.115 n
 // OR
 ./prospector -q 25 -s -p xorr:16,qoa,xorr:17,qoa,xorr:13
 
+./prospector -Eep xorr:17,qoa:df3,xorr:18,qoa:35,xorr:13
+bias      = 0.029998121369236377
+speed     = 0.117 nsec / hash
+
 ./prospector -Eep xorr:17,qoa:9f3,xorr:18,qoa:35,xorr:13
 bias      = 0.030993477898915007
+speed     = 0.118 nsec / hash
+
+./prospector -Eep xorr:17,qoa:5f3,xorr:18,qoa:35,xorr:13
+bias      = 0.03153951018476308
 speed     = 0.118 nsec / hash
 
 ./prospector -Eep xorr:17,qoa:6c83,xorr:18,qoa:1b3d,xorr:13
@@ -23,6 +31,18 @@ speed     = 0.118 nsec / hash
 ./prospector -Eep xorr:17,qoa:29f3,xorr:18,qoa:35,xorr:13
 bias      = 0.031659194437886236
 speed     = 0.120 nsec / hash
+
+./prospector -Eep xorr:17,qoa:19f3,xorr:18,qoa:35,xorr:13
+bias      = 0.031771220121820293
+speed     = 0.118 nsec / hash
+
+./prospector -Eep xorr:17,qoa:bf3,xorr:18,qoa:35,xorr:13
+bias      = 0.032017389943570437
+speed     = 0.118 nsec / hash
+
+./prospector -Eep xorr:17,qoa:cf3,xorr:18,qoa:35,xorr:13
+bias      = 0.032075470190102401
+speed     = 0.118 nsec / hash
 
 ./prospector -Eep xorr:16,qoa:76c9,xorr:18,qoa:9f9,xorr:13
 bias      = 0.032924386375746129
