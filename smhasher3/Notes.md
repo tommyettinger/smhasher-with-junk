@@ -12,6 +12,10 @@ Compare with the best-known "xorr,mul,xorr,mul,xorr" hash, which runs at 0.115 n
 // OR
 ./prospector -q 25 -s -p xorr:16,qoa,xorr:17,qoa,xorr:13
 
+./prospector -Eep xorr:17,qoa:14f3,xorr:18,qoa:1a1,xorr:13
+bias      = 0.027923254122414237
+speed     = 0.118 nsec / hash
+
 ./prospector -Eep xorr:17,qoa:14f3,xorr:18,qoa:1f7,xorr:13
 bias      = 0.028041491008171843
 speed     = 0.118 nsec / hash
