@@ -245,3 +245,22 @@ bias      = 0.10075753534782024
 speed     = 0.115 nsec / hash
 ```
 
+Variant that does more work:
+
+```
+./prospector -Eep xorr:16,qoa:64bb,xrot2:10:29,qoa:89eb,xrot2:20:13
+bias      = 0.021479108829517202
+speed     = 0.133 nsec / hash
+
+./prospector -Eep xorr:16,qoa:a529,xrot2:1:20,qoa:1eb7,xrot2:20:13
+bias      = 0.021882584727842387
+speed     = 0.133 nsec / hash
+
+./prospector -Eep xorr:16,qoa:a549,xrot2:1:20,qoa:1eb7,xrot2:20:13
+bias      = 0.021917687694243675
+speed     = 0.135 nsec / hash
+
+./prospector -Eep xorr:16,qoa:BA57,xrot2:9:15,qoa:4d,xrot2:19:25
+bias      = 0.023350931589340974
+speed     = 0.158 nsec / hash
+```
