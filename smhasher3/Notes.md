@@ -250,6 +250,22 @@ Variant that does more work:
 ```
 ./prospector -q 28 -s -p xorr:16,qoa,xrot2,qoa,xrot2
 
+./prospector -Eep xorr:15,qoa:afd,xrot2:12:19,qoa:bad,xrot2:19:14
+bias      = 0.020228232477912965
+speed     = 0.132 nsec / hash
+
+./prospector -Eep xorr:15,qoa:ff41,xrot2:12:27,qoa:aed5,xrot2:19:14
+bias      = 0.021072750603730258
+speed     = 0.131 nsec / hash
+
+./prospector -Eep xorr:15,qoa:ff41,xrot2:12:27,qoa:aed7,xrot2:19:14
+bias      = 0.021154493875184571
+speed     = 0.133 nsec / hash
+
+./prospector -Eep xorr:15,qoa:285,xrot2:12:27,qoa:aed5,xrot2:19:14
+bias      = 0.021164723880609328
+speed     = 0.133 nsec / hash
+
 ./prospector -Eep xorr:16,qoa:e4f3,xrot2:10:24,qoa:16c5,xrot2:7:17
 bias      = 0.021205678350941923
 speed     = 0.133 nsec / hash
