@@ -250,6 +250,10 @@ Variant that does more work:
 ```
 ./prospector -q 28 -s -p xorr:16,qoa,xrot2,qoa,xrot2
 
+./prospector -Eep xorr:15,qoa:2ff3,xrot2:12:19,qoa:31a3,xrot2:19:14
+bias      = 0.019965318640376234
+speed     = 0.132 nsec / hash
+
 ./prospector -Eep xorr:15,qoa:2ff3,xrot2:12:19,qoa:3163,xrot2:19:14
 bias      = 0.020041991741968267
 speed     = 0.132 nsec / hash
