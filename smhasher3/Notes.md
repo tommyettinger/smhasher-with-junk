@@ -248,13 +248,27 @@ speed     = 0.115 nsec / hash
 Variant that does more work:
 
 ```
+./prospector -q 28 -s -p xorr:16,qoa,xrot2,qoa,xrot2
+
+./prospector -Eep xorr:16,qoa:e4f3,xrot2:10:24,qoa:16c5,xrot2:7:17
+bias      = 0.021205678350941923
+speed     = 0.133 nsec / hash
+
 ./prospector -Eep xorr:16,qoa:64bb,xrot2:10:29,qoa:89eb,xrot2:20:13
 bias      = 0.021479108829517202
 speed     = 0.133 nsec / hash
 
+./prospector -Eep xorr:16,qoa:e4f3,xrot2:8:24,qoa:16c5,xrot2:7:17
+bias      = 0.021784566453100718
+speed     = 0.135 nsec / hash
+
 ./prospector -Eep xorr:16,qoa:a529,xrot2:1:20,qoa:1eb7,xrot2:20:13
 bias      = 0.021882584727842387
 speed     = 0.133 nsec / hash
+
+./prospector -Eep xrot2:8:27,qoa:7b63,xrot2:16:20,qoa:adcd,xrot2:2:17
+bias      = 0.021884613973307016
+speed     = 0.139 nsec / hash
 
 ./prospector -Eep xorr:16,qoa:a549,xrot2:1:20,qoa:1eb7,xrot2:20:13
 bias      = 0.021917687694243675
